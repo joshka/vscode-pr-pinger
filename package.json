@@ -6,9 +6,26 @@
   "engines": {
     "vscode": "^1.67.0"
   },
-  "description": "",
+  "description": "Status bar nudges for recent microsoft/vscode pull requests that still need review.",
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "github",
+    "pull request",
+    "review",
+    "vscode"
+  ],
   "repository": {
     "url": "https://github.com/jrieken/vscode-pr-pinger"
+  },
+  "homepage": "https://github.com/jrieken/vscode-pr-pinger#readme",
+  "bugs": {
+    "url": "https://github.com/jrieken/vscode-pr-pinger/issues"
+  },
+  "galleryBanner": {
+    "color": "#007ACC",
+    "theme": "dark"
   },
   "main": "out/extension.js",
   "activationEvents": [
